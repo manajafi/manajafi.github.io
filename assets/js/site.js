@@ -123,7 +123,7 @@
         toolbar.innerHTML =
             '<div class="skills-search-box">' +
             '  <i class="bi bi-search" aria-hidden="true"></i>' +
-            '  <input type="search" class="skills-search-input" placeholder="جستجوی مهارت (مثلاً Blazor، RAG، SQL...)" aria-label="جستجوی مهارت‌های فنی">' +
+            '  <input type="search" class="skills-search-input" placeholder="جستجوی مهارت (مثلاً C#، Blazor، SQL Server...)" aria-label="جستجوی مهارت‌های فنی">' +
             "</div>" +
             '<div class="skills-level-filters" role="group" aria-label="فیلتر سطح مهارت">' +
             '  <button type="button" class="skills-filter-btn active" data-level="all">همه سطوح</button>' +
