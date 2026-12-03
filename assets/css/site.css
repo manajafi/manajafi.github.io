@@ -232,6 +232,8 @@ pre code.hljs {
 
 .event-gallery .event-photo {
   position: relative;
+  min-width: 0;
+  min-height: 0;
   margin: 0;
   padding: 0;
   border: 0;
@@ -242,6 +244,64 @@ pre code.hljs {
 
 .event-gallery .event-photo:first-child {
   grid-row: 1 / 3;
+}
+
+.event-gallery .event-photos[data-photo-count="1"],
+.event-gallery .event-photos:has(> .event-photo:only-child) {
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  gap: 0;
+}
+
+.event-gallery .event-photos[data-photo-count="1"] .event-photo:first-child,
+.event-gallery .event-photo:only-child {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+}
+
+.event-gallery .event-photos[data-photo-count="2"],
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(2)) {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+}
+
+.event-gallery .event-photos[data-photo-count="2"] .event-photo:first-child,
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(2)) .event-photo:first-child {
+  grid-row: auto;
+}
+
+.event-gallery .event-photos[data-photo-count="4"],
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(4)) {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.event-gallery .event-photos[data-photo-count="4"] .event-photo:first-child,
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(4)) .event-photo:first-child {
+  grid-row: auto;
+}
+
+.event-gallery .event-photos[data-photo-count="5"],
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(5)) {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+}
+
+.event-gallery .event-photos[data-photo-count="5"] .event-photo:first-child,
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(5)) .event-photo:first-child {
+  grid-column: span 2;
+  grid-row: auto;
+}
+
+.event-gallery .event-photos[data-photo-count="6"],
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(6)) {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+}
+
+.event-gallery .event-photos[data-photo-count="6"] .event-photo:first-child,
+.event-gallery .event-photos:has(> .event-photo:first-child:nth-last-child(6)) .event-photo:first-child {
+  grid-row: auto;
 }
 
 .event-gallery .event-photo img {

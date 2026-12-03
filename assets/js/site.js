@@ -1,4 +1,14 @@
 ﻿(function () {
+    function initGalleryLayouts() {
+        var groups = document.querySelectorAll(".event-gallery .event-photos");
+        groups.forEach(function (group) {
+            var count = group.querySelectorAll(":scope > .event-photo").length;
+            if (count > 0) {
+                group.setAttribute("data-photo-count", String(count));
+            }
+        });
+    }
+
     function initGalleryModal() {
         var modalEl = document.getElementById("galleryImageModal");
         if (!modalEl || modalEl.dataset.galleryReady === "true") {
@@ -33,9 +43,14 @@
         });
     }
 
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", initGalleryModal);
-    } else {
+    function initSite() {
+        initGalleryLayouts();
         initGalleryModal();
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initSite);
+    } else {
+        initSite();
     }
 })();
