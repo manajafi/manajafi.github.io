@@ -43,9 +43,69 @@
         });
     }
 
+    function syncMobileNavUi() {
+        var isOpen = document.body.classList.contains("mobile-nav-active");
+        var toggleBtn = document.querySelector(".mobile-nav-toggle");
+
+        if (!toggleBtn) {
+            return;
+        }
+
+        toggleBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        toggleBtn.setAttribute(
+            "aria-label",
+            isOpen ? "بستن منو" : "باز و بسته کردن منو"
+        );
+    }
+
+    function closeMobileNav() {
+        if (!document.body.classList.contains("mobile-nav-active")) {
+            return;
+        }
+
+        var toggleBtn = document.querySelector(".mobile-nav-toggle");
+        if (toggleBtn) {
+            toggleBtn.click();
+        }
+    }
+
+    function initMobileNav() {
+        if (document.body.dataset.mobileNavReady === "true") {
+            return;
+        }
+
+        document.body.dataset.mobileNavReady = "true";
+
+        document.addEventListener("click", function (event) {
+            if (event.target.closest(".mobile-nav-toggle")) {
+                window.setTimeout(syncMobileNavUi, 0);
+                return;
+            }
+
+            if (event.target.closest(".mobile-nav-backdrop")) {
+                closeMobileNav();
+            }
+        });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                closeMobileNav();
+            }
+        });
+
+        window.addEventListener("resize", function () {
+            if (window.innerWidth >= 992) {
+                closeMobileNav();
+            }
+        });
+
+        syncMobileNavUi();
+    }
+
     function initSite() {
         initGalleryLayouts();
         initGalleryModal();
+        initMobileNav();
     }
 
     if (document.readyState === "loading") {

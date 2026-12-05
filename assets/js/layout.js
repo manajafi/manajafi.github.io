@@ -43,14 +43,15 @@ class SiteHeader extends HTMLElement {
     <div class="container d-flex align-items-center justify-content-between gap-3">
         <a href="index.html" class="header-brand">محمد امین نجفی</a>
 
-        <nav id="navmenu" class="navmenu">
+        <nav id="navmenu" class="navmenu" aria-label="منوی اصلی">
             <ul>
                 ${navLinksHtml}
             </ul>
         </nav>
 
-        <i class="mobile-nav-toggle bi bi-list" aria-label="منو"></i>
+        <button type="button" class="mobile-nav-toggle bi bi-list" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="navmenu"></button>
     </div>
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
 </header>`;
   }
 }
