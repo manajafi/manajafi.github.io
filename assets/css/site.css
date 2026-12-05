@@ -630,10 +630,15 @@ button.mobile-nav-toggle {
   }
 
   .mobile-nav-active .navmenu {
+    top: 62px !important;
+    right: 0 !important;
+    left: 0 !important;
+    bottom: auto !important;
+    width: 100% !important;
     max-height: min(72vh, 420px);
     visibility: visible;
     opacity: 1;
-    overflow-y: auto;
+    overflow: auto !important;
     padding: 12px 16px 18px;
     box-shadow: 0 16px 28px rgba(15, 23, 42, 0.12);
     background-color: #ffffff !important;
@@ -659,6 +664,8 @@ button.mobile-nav-toggle {
     font-size: 15px;
     font-weight: 600;
     white-space: normal;
+    justify-content: flex-start;
+    width: 100%;
   }
 
   .navmenu a svg {
