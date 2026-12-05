@@ -1,7 +1,7 @@
 ﻿@font-face {
   font-family: "IRANSansX";
   src: url("../font/IRANSansXFaNum-Regular.woff") format("woff");
-  font-weight: 400;
+  font-weight: 500;
   font-style: normal;
 }
 
@@ -39,7 +39,7 @@ p {
   font-weight: 500;
   font-size: 16px;
   padding: 10px 10px;
-  border-radius: 10px;
+  border-radius: 5px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
@@ -110,14 +110,14 @@ pre code.hljs {
 }
 
 .skill-item {
-  margin-bottom: 1.2rem;
+  margin-bottom: 10px;
 }
 
 .skill-info {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.5rem;
+  margin-bottom: 10px;
   flex-wrap: wrap;
   gap: 5px;
 }
@@ -457,7 +457,7 @@ section {
 }
 
 .header-brand {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--heading-color);
   text-decoration: none;
@@ -513,12 +513,12 @@ button.mobile-nav-toggle {
 
   .navmenu a,
   .navmenu a:focus {
-    padding: 5px 14px;
+    padding: 10px;
     font-size: 14px;
     font-weight: 500;
     color: var(--heading-color);
-    border-radius: 10px;
-    gap: 7px;
+    border-radius: 5px;
+    gap: 8px;
     border: 1px solid transparent;
     background: transparent;
     backdrop-filter: none;
@@ -527,8 +527,8 @@ button.mobile-nav-toggle {
   }
 
   .navmenu a svg {
-    width: 17px;
-    height: 17px;
+    width: 18px;
+    height: 18px;
     flex-shrink: 0;
     opacity: 0.75;
     transition: opacity 0.2s ease;
@@ -549,7 +549,7 @@ button.mobile-nav-toggle {
     font-weight: 700;
     background: color-mix(in srgb, var(--accent-color), transparent 90%);
     border: 1px solid color-mix(in srgb, var(--accent-color), transparent 75%);
-    border-radius: 10px;
+    border-radius: 5px;
     box-shadow: none;
   }
 
@@ -561,7 +561,7 @@ button.mobile-nav-toggle {
 
 @media (max-width: 991.95px) {
   body {
-    padding-top: 62px;
+    padding-top: 50px;
   }
 
   #header.header {
@@ -570,7 +570,7 @@ button.mobile-nav-toggle {
 
   #header.header > .container {
     position: relative;
-    min-height: 54px;
+    min-height: 50px;
   }
 
   .mobile-nav-toggle {
@@ -588,12 +588,15 @@ button.mobile-nav-toggle {
     color: var(--heading-color) !important;
     background: transparent;
     border: 1px solid transparent;
-    border-radius: 10px;
+    border-radius: 5px;
     line-height: 1;
     cursor: pointer;
     z-index: 1110;
     box-shadow: none;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease;
   }
 
   .mobile-nav-active .mobile-nav-toggle,
@@ -626,7 +629,11 @@ button.mobile-nav-toggle {
     box-shadow: none;
     padding: 0;
     z-index: 1090;
-    transition: max-height 0.28s ease, opacity 0.2s ease, visibility 0.2s ease, box-shadow 0.2s ease;
+    transition:
+      max-height 0.28s ease,
+      opacity 0.2s ease,
+      visibility 0.2s ease,
+      box-shadow 0.2s ease;
   }
 
   .mobile-nav-active .navmenu {
@@ -684,7 +691,11 @@ button.mobile-nav-toggle {
   .navmenu .active,
   .navmenu .active:focus {
     color: var(--accent-color) !important;
-    background: color-mix(in srgb, var(--accent-color), transparent 88%) !important;
+    background: color-mix(
+      in srgb,
+      var(--accent-color),
+      transparent 88%
+    ) !important;
     border: 1px solid color-mix(in srgb, var(--accent-color), transparent 65%) !important;
     border-radius: 12px;
     box-shadow: none;
@@ -707,4 +718,18 @@ button.mobile-nav-toggle {
   .mobile-nav-active .mobile-nav-backdrop {
     display: block;
   }
+}
+
+.features .advanced-features-section .advanced-feature-card .feature-header .feature-status-badge,
+.features .advanced-features-section .advanced-feature-card .feature-header .feature-status-badge.cloud {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 78%);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
 }
