@@ -430,6 +430,13 @@ pre code.hljs {
   object-fit: cover;
 }
 
+@media (max-width: 768px) {
+  .about .profile-image-wrapper .profile-image {
+    width: 250px;
+    height: 250px;
+  }
+}
+
 .navmenu .profile-img img {
   width: 200px;
   height: 200px;
