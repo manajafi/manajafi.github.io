@@ -433,18 +433,6 @@ pre code.hljs {
   display: block;
 }
 
-@media (min-width: 992px) {
-  .hero .hero-content {
-    flex: 0 0 52%;
-    max-width: 52%;
-  }
-
-  .hero .hero-image {
-    flex: 0 0 48%;
-    max-width: 48%;
-  }
-}
-
 .about .profile-image-wrapper .profile-image {
   margin: 0 auto;
 }
