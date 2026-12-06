@@ -180,11 +180,34 @@
         }
     }
 
+    function initPartnersMarquee() {
+        var rows = document.querySelectorAll(".partners-marquee-row");
+        if (!rows.length) {
+            return;
+        }
+
+        rows.forEach(function (row) {
+            if (row.dataset.marqueeReady === "true") {
+                return;
+            }
+            var group = row.querySelector(".partners-marquee-group");
+            if (!group) {
+                return;
+            }
+            row.dataset.marqueeReady = "true";
+
+            var clone = group.cloneNode(true);
+            clone.setAttribute("aria-hidden", "true");
+            row.appendChild(clone);
+        });
+    }
+
     function initSite() {
         initGalleryLayouts();
         initGalleryModal();
         initMobileNav();
         initSkillsCounters();
+        initPartnersMarquee();
     }
 
     if (document.readyState === "loading") {
