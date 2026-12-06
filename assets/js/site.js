@@ -202,12 +202,48 @@
         });
     }
 
+    function initCoursesFilter() {
+        var layouts = document.querySelectorAll(".courses-filter-layout");
+        layouts.forEach(function (layout) {
+            if (layout.dataset.filterReady === "true") {
+                return;
+            }
+
+            var filters = layout.querySelectorAll(".portfolio-filters li[data-filter]");
+            var items = layout.querySelectorAll(".courses-grid > *");
+            if (!filters.length || !items.length) {
+                return;
+            }
+
+            layout.dataset.filterReady = "true";
+
+            filters.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var active = layout.querySelector(".portfolio-filters .filter-active");
+                    if (active) {
+                        active.classList.remove("filter-active");
+                    }
+                    btn.classList.add("filter-active");
+
+                    var selector = btn.getAttribute("data-filter") || "*";
+                    var cls = selector.charAt(0) === "." ? selector.slice(1) : "";
+
+                    items.forEach(function (item) {
+                        var show = selector === "*" || (cls && item.classList.contains(cls));
+                        item.classList.toggle("is-hidden", !show);
+                    });
+                });
+            });
+        });
+    }
+
     function initSite() {
         initGalleryLayouts();
         initGalleryModal();
         initMobileNav();
         initSkillsCounters();
         initPartnersMarquee();
+        initCoursesFilter();
     }
 
     if (document.readyState === "loading") {

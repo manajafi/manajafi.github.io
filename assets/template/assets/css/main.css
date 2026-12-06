@@ -354,13 +354,14 @@ h6 {
   position: fixed;
   visibility: hidden;
   opacity: 0;
-  right: 15px;
-  bottom: -15px;
+  right: 20px;
+  bottom: -20px;
   z-index: 99999;
   background-color: #fff;
   width: 50px;
   height: 50px;
   border-radius: 50px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
   transition: all 0.3s;
 }
 
@@ -378,7 +379,7 @@ h6 {
 .scroll-top.active {
   visibility: visible;
   opacity: 1;
-  bottom: 15px;
+  bottom: 20px;
 }
 
 /*--------------------------------------------------------------
@@ -501,24 +502,21 @@ section,
 
 @media (max-width: 991px) {
   .hero .hero-content {
-    padding: 50px;
+    padding: 20px;
     text-align: center;
   }
 }
 
 @media (max-width: 576px) {
   .hero .hero-content {
-    padding: 50px;
+    padding: 20px;
   }
-}
-
-.hero .content-wrapper {
-  max-width: 800px;
 }
 
 .hero .hero-title {
   font-size: 42px;
   font-weight: bold;
+  margin-bottom: 10px;
 }
 
 @media (max-width: 768px) {
@@ -529,7 +527,7 @@ section,
 
 @media (max-width: 576px) {
   .hero .hero-title {
-    font-size: 24px;
+    font-size: 22px;
   }
 }
 
@@ -541,7 +539,7 @@ section,
 .hero .lead {
   font-size: 20px;
   color: color-mix(in srgb, var(--default-color), transparent 0%);
-  margin-bottom: 3rem;
+  margin-bottom: 50px;
 }
 
 @media (max-width: 768px) {
@@ -553,7 +551,7 @@ section,
 .hero .hero-stats {
   display: flex;
   gap: 2rem;
-  margin-bottom: 3rem;
+  margin-bottom: 50px;
 }
 
 @media (max-width: 768px) {
@@ -599,7 +597,7 @@ section,
 @media (max-width: 768px) {
   .hero .hero-actions {
     justify-content: center;
-    margin-bottom: 3rem;
+    margin-bottom: 50px;
   }
 }
 
@@ -674,7 +672,7 @@ section,
 }
 
 .hero .social-links a i {
-  font-size: 20px;
+  font-size: 22px;
   line-height: 0;
 }
 
@@ -683,13 +681,11 @@ section,
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 50px;
 }
 
 @media (max-width: 991px) {
   .hero .hero-image {
     min-height: auto;
-    padding: 10px 50px;
   }
 }
 
@@ -1044,12 +1040,14 @@ section,
   display: flex;
   gap: 10px;
   justify-content: center;
+      margin-top: 50px;
 }
 
 @media (max-width: 576px) {
   .about .about-content .cta-section .action-buttons {
     flex-direction: column;
     align-items: center;
+    margin-top: 50px;
   }
 }
 
@@ -1372,7 +1370,7 @@ section,
 # Resume Section
 --------------------------------------------------------------*/
 .resume .section-header {
-  margin-bottom: 2.5rem;
+  margin-bottom: 10px;;
 }
 
 .resume .section-header h2 {
@@ -1396,7 +1394,7 @@ section,
 }
 
 .resume .experience-section {
-  padding-right: 22px;
+  padding-right: 20px;
 }
 
 .resume .experience-section .experience-cards .experience-card {
@@ -1471,7 +1469,7 @@ section,
   .duration {
   background: color-mix(in srgb, var(--accent-color), transparent 80%);
   color: var(--accent-color);
-  padding: 0.5rem 0.8rem;
+  padding: 10px 15px;
   border-radius: 16px;
   font-size: 14px;
   font-weight: 500;
@@ -1560,6 +1558,7 @@ section,
   position: relative;
   padding-left: 3rem;
   margin-bottom: 10px;
+  margin-top: 10px;
 }
 
 .resume .education-section .education-timeline .education-item:last-child {
@@ -1612,7 +1611,6 @@ section,
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  margin-bottom: 10px;
 }
 
 .resume
@@ -1637,7 +1635,7 @@ section,
   .year {
   background: var(--accent-color);
   color: var(--contrast-color);
-  padding: 0.3rem 0.7rem;
+  padding: 10px 15px;
   border-radius: 16px;
   font-size: 0.8rem;
   font-weight: 500;
@@ -1674,7 +1672,7 @@ section,
   .resume .education-section {
     padding-left: 0;
     padding-right: 0;
-    margin-bottom: 3rem;
+    margin-bottom: 50px;
   }
 
   .resume .section-header h2 {
@@ -1783,14 +1781,14 @@ section,
 }
 
 .services .service-item .icon i {
-  font-size: 34px;
+  font-size: 38px;
   color: color-mix(in srgb, var(--accent-color), transparent 15%);
   transition: all 0.3s ease-in-out;
 }
 
 .services .service-item h3 {
   font-size: 16px;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
   font-weight: bold;
   color: var(--heading-color);
   font-family: var(--heading-font);
@@ -3576,7 +3574,7 @@ team-member {
   flex-wrap: wrap;
   gap: 10px;
   padding: 0;
-  margin: 0 0 50px;
+  margin: 0 0 30px;
   list-style: none;
 }
 
