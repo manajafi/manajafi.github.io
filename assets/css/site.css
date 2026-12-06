@@ -423,7 +423,7 @@ pre code.hljs {
 }
 
 .hero .image-container {
-  max-width: 600px;
+  max-width: 500px;
   width: 100%;
 }
 
@@ -446,6 +446,23 @@ pre code.hljs {
     width: 250px;
     height: 250px;
   }
+}
+
+.resume .education-section .education-timeline .education-item .education-content .degree-header {
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.resume .education-section .education-timeline .education-item .education-content .degree-header .role-info h3 {
+  margin: 0 0 0.3rem 0;
+}
+
+.resume .education-section .education-timeline .education-item .education-content .degree-header .role-info .institution {
+  margin: 0;
+}
+
+.resume .education-section .education-timeline .education-item .education-content .degree-header .year {
+  flex-shrink: 0;
 }
 
 .navmenu .profile-img img {
