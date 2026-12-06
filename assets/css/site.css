@@ -422,6 +422,29 @@ pre code.hljs {
   justify-content: center;
 }
 
+.hero .image-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.hero .image-container .hero-main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .hero .hero-content {
+    flex: 0 0 52%;
+    max-width: 52%;
+  }
+
+  .hero .hero-image {
+    flex: 0 0 48%;
+    max-width: 48%;
+  }
+}
+
 .about .profile-image-wrapper .profile-image {
   margin: 0 auto;
 }
@@ -732,11 +755,9 @@ button.mobile-nav-toggle {
   background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
   color: var(--accent-color);
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 78%);
-  padding: 6px 12px;
+  padding: 8px 15px;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.2;
   white-space: nowrap;
 }
