@@ -102,10 +102,89 @@
         syncMobileNavUi();
     }
 
+    function initSkillsCounters() {
+        var grid = document.querySelector(".skills-grid");
+        if (!grid || grid.dataset.countersReady === "true") {
+            return;
+        }
+
+        var headings = grid.querySelectorAll(".skill-item h4");
+        if (!headings.length) {
+            return;
+        }
+
+        grid.dataset.countersReady = "true";
+
+        var items = [];
+        headings.forEach(function (el) {
+            var raw = (el.textContent || "").trim();
+            var match = raw.match(/^(\d+)(.*)$/);
+            if (!match) {
+                return;
+            }
+            var target = parseInt(match[1], 10);
+            var suffix = match[2] || "";
+            items.push({ el: el, target: target, suffix: suffix });
+            el.textContent = "0" + suffix;
+        });
+
+        if (!items.length) {
+            return;
+        }
+
+        var hasAnimated = false;
+        function startCounters() {
+            if (hasAnimated) {
+                return;
+            }
+            hasAnimated = true;
+
+            var duration = 2800;
+            var startTime = null;
+
+            function step(timestamp) {
+                if (!startTime) {
+                    startTime = timestamp;
+                }
+                var progress = Math.min((timestamp - startTime) / duration, 1);
+                var eased = 1 - Math.pow(1 - progress, 3);
+
+                items.forEach(function (item) {
+                    var value = Math.round(eased * item.target);
+                    item.el.textContent = String(value) + item.suffix;
+                });
+
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            }
+
+            window.requestAnimationFrame(step);
+        }
+
+        if ("IntersectionObserver" in window) {
+            var observer = new IntersectionObserver(
+                function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            startCounters();
+                            observer.disconnect();
+                        }
+                    });
+                },
+                { threshold: 0.35 }
+            );
+            observer.observe(grid);
+        } else {
+            startCounters();
+        }
+    }
+
     function initSite() {
         initGalleryLayouts();
         initGalleryModal();
         initMobileNav();
+        initSkillsCounters();
     }
 
     if (document.readyState === "loading") {
