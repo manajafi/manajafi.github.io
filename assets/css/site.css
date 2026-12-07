@@ -360,8 +360,8 @@ pre code.hljs {
 .event-gallery .event-meta {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin: 5px 0 12px;
+  gap: 5px;
+  margin: 0 0 10px;
 }
 
 .event-gallery .event-meta span {
@@ -565,7 +565,7 @@ button.mobile-nav-toggle {
   .navmenu ul {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     padding: 0;
     margin: 0;
     overflow: visible;
@@ -578,7 +578,7 @@ button.mobile-nav-toggle {
     font-weight: 500;
     color: var(--heading-color);
     border-radius: 5px;
-    gap: 8px;
+    gap: 10px;
     border: 1px solid transparent;
     background: transparent;
     backdrop-filter: none;
@@ -640,11 +640,11 @@ button.mobile-nav-toggle {
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
-    width: 42px;
-    height: 42px;
+    width: 50px;
+    height: 50px;
     margin: 0;
     padding: 0;
-    font-size: 26px;
+    font-size: 24px;
     color: var(--heading-color) !important;
     background: transparent;
     border: 1px solid transparent;
@@ -668,14 +668,14 @@ button.mobile-nav-toggle {
     background: color-mix(in srgb, var(--accent-color), transparent 90%);
     border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
     font-size: 28px;
-    width: 42px;
-    height: 42px;
+    width: 50px;
+    height: 50px;
     box-shadow: none;
   }
 
   .navmenu {
     position: fixed !important;
-    top: 62px !important;
+    top: 50px !important;
     right: 0 !important;
     left: 0 !important;
     bottom: auto !important;
@@ -697,7 +697,7 @@ button.mobile-nav-toggle {
   }
 
   .mobile-nav-active .navmenu {
-    top: 62px !important;
+    top: 50px !important;
     right: 0 !important;
     left: 0 !important;
     bottom: auto !important;
@@ -714,7 +714,7 @@ button.mobile-nav-toggle {
   .navmenu ul {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 10px;
     padding: 0;
     margin: 0;
     overflow: visible;
@@ -793,7 +793,7 @@ button.mobile-nav-toggle {
   background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
   color: var(--accent-color);
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 78%);
-  padding: 8px 15px;  
+  padding: 8px 15px;
   font-size: 12px;
   font-weight: 700;
   white-space: nowrap;
@@ -819,8 +819,8 @@ button.mobile-nav-toggle {
 }
 
 .features-2 .courses-grid .feature-item {
-  gap: 16px;
-  padding: 22px;
+  gap: 10px;
+  padding: 20px;
   align-items: flex-start;
   height: 100%;
 }
@@ -835,21 +835,19 @@ button.mobile-nav-toggle {
 .features-2 .courses-grid .feature-item .feature-content h4 {
   font-size: 16px;
   font-weight: 700;
-  line-height: 1.5;
-  margin-bottom: 6px;
+  margin-bottom: 10px;
 }
 
 .features-2 .courses-grid .feature-item .feature-content h5 {
   font-size: 14px;
   font-weight: 500;
   color: color-mix(in srgb, var(--default-color), transparent 20%);
-  line-height: 1.6;
   margin-bottom: 10px;
 }
 
 .features-2 .courses-grid .feature-item .feature-content p {
-  margin-bottom: 14px;
-  line-height: 1.85;
+  margin-bottom: 10px;
+  line-height: 2;
 }
 
 .features-2 .courses-grid .feature-item .feature-content .feature-tags {
@@ -859,6 +857,12 @@ button.mobile-nav-toggle {
 @media (max-width: 767.98px) {
   .features-2 .courses-grid {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 10px;
   }
+}
+
+/* Footer: social icons first with spacing before copyright */
+.footer .social-links {
+  margin-top: 0;
+  margin-bottom: 20px;
 }

@@ -41,16 +41,16 @@ class SiteFooter extends HTMLElement {
     this.outerHTML = `
 <footer id="footer" class="footer dark-background">
     <div class="container">
-        <div class="copyright text-center">
-            <p>© <span>۱۴۰۳ - ۱۴۰۵</span> | <span>کلیه حق و حقوق این وب سایت محفوظ می‌باشد.</span></p>
-        </div>
-
         <div class="social-links d-flex justify-content-center">
             <a href="https://wa.me/+989366605048/"><i class="bi bi-whatsapp"></i></a>
             <a href="https://github.com/manajafi"><i class="bi bi-github"></i></a>
             <a href="https://t.me/manajafidev"><i class="bi bi-telegram"></i></a>
             <a href="https://www.instagram.com/mohammadaminnajafi74?igsh=MWFndGhsNHpvY3h0bw=="><i class="bi bi-instagram"></i></a>
             <a href="https://www.linkedin.com/in/mohammad-amin-najafi"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <div class="copyright text-center">
+            <p>© <span>۱۴۰۳ - ۱۴۰۵</span> | <span>کلیه حق و حقوق این وب سایت محفوظ می‌باشد.</span></p>
         </div>
     </div>
 </footer>
