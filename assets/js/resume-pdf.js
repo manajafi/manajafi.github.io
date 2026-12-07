@@ -34,7 +34,7 @@
   }
 
   function collectLiveSiteData(resumeDoc, projectsDoc) {
-    // 1. Identity & Bio from current index.html DOM
+
     var heroTitleEl = document.querySelector("#hero .hero-title");
     var nameText = "محمد امین نجفی";
     if (heroTitleEl) {
@@ -80,7 +80,6 @@
       };
     });
 
-    // 2. Contact links from footer
     var whatsappLink = document.querySelector('a[href*="wa.me"]');
     var phoneDisplay = "0936 660 5048";
     if (whatsappLink) {
@@ -94,7 +93,6 @@
       }
     }
 
-    // 3. Work experiences from resume.html
     var works = Array.from(resumeDoc.querySelectorAll(".experience-card")).map(
       function (card) {
         return {
@@ -106,7 +104,6 @@
       },
     );
 
-    // 4. Teaching items from resume.html
     var teachings = Array.from(
       resumeDoc.querySelectorAll(".education-item"),
     ).map(function (item) {
@@ -117,7 +114,6 @@
       };
     });
 
-    // 5. Skills from resume.html
     var skillGroups = Array.from(resumeDoc.querySelectorAll(".skill-card")).map(
       function (card) {
         var title = cleanText(card.querySelector(".skill-header h3"));
@@ -135,7 +131,6 @@
       },
     );
 
-    // 6. Projects from projects.html
     var projects = Array.from(
       projectsDoc.querySelectorAll(".advanced-feature-card"),
     ).map(function (card) {

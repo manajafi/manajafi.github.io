@@ -237,6 +237,46 @@
         });
     }
 
+    function initSkillsFilter() {
+        var section = document.getElementById("skills");
+        if (!section || section.dataset.skillsFilterReady === "true") {
+            return;
+        }
+
+        var filters = section.querySelectorAll(".portfolio-filters li[data-filter]");
+        var cards = section.querySelectorAll(".skills-grid [data-skill-category]");
+        if (!filters.length || !cards.length) {
+            return;
+        }
+
+        section.dataset.skillsFilterReady = "true";
+
+        filters.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                var active = section.querySelector(".portfolio-filters .filter-active");
+                if (active) {
+                    active.classList.remove("filter-active");
+                }
+                btn.classList.add("filter-active");
+
+                var target = btn.getAttribute("data-filter") || "*";
+
+                cards.forEach(function (card) {
+                    var category = card.getAttribute("data-skill-category");
+                    var show = target === "*" || category === target;
+                    card.classList.toggle("is-hidden", !show);
+
+                    if (show) {
+                        card.classList.add("aos-animate");
+                        card.classList.remove("skill-card-entering");
+                        void card.offsetWidth;
+                        card.classList.add("skill-card-entering");
+                    }
+                });
+            });
+        });
+    }
+
     function initSite() {
         initGalleryLayouts();
         initGalleryModal();
@@ -244,6 +284,7 @@
         initSkillsCounters();
         initPartnersMarquee();
         initCoursesFilter();
+        initSkillsFilter();
     }
 
     if (document.readyState === "loading") {

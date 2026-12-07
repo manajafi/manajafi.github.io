@@ -125,10 +125,9 @@ pre code.hljs {
 .skill-name {
   font-weight: 600;
   font-size: 14px;
-  color: #333; /* رنگ متن نام مهارت */
+  color: #111;
 }
 
-/* استایل لیبل سطح (متخصص، پیشرفته و...) */
 .skill-level-badge {
   font-size: 12px;
   padding: 5px 10px;
@@ -137,21 +136,20 @@ pre code.hljs {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* رنگ‌بندی سطوح مختلف */
 .level-expert {
-  background-color: #6f42c1; /* بنفش تیره - متخصص */
+  background-color: #6f42c1;
 }
 
 .level-advanced {
-  background-color: #20c997; /* سبز آبی - پیشرفته */
+  background-color: #20c997;
 }
 
 .level-intermediate {
-  background-color: #fd7e14; /* نارنجی - متوسط */
+  background-color: #fd7e14;
 }
 
 .level-basic {
-  background-color: #6c757d; /* خاکستری - مقدماتی */
+  background-color: #6c757d;
 }
 
 .skill-bar {
@@ -169,20 +167,44 @@ pre code.hljs {
   position: relative;
 }
 
-.progress-bar.expert-bar {
+.skills
+  .skills-grid
+  .skill-card
+  .skill-item
+  .skill-bar
+  .progress-bar.expert-bar {
   background: linear-gradient(90deg, #6f42c1, #a66efa);
+  box-shadow: 0 2px 8px rgba(111, 66, 193, 0.28);
 }
 
-.progress-bar.advanced-bar {
-  background: linear-gradient(90deg, #20c997, #6ee7b9);
+.skills
+  .skills-grid
+  .skill-card
+  .skill-item
+  .skill-bar
+  .progress-bar.advanced-bar {
+  background: linear-gradient(90deg, #1aa179, #20c997);
+  box-shadow: 0 2px 8px rgba(32, 201, 151, 0.28);
 }
 
-.progress-bar.intermediate-bar {
-  background: linear-gradient(90deg, #fd7e14, #ffad60);
+.skills
+  .skills-grid
+  .skill-card
+  .skill-item
+  .skill-bar
+  .progress-bar.intermediate-bar {
+  background: linear-gradient(90deg, #e8680c, #fd9843);
+  box-shadow: 0 2px 8px rgba(253, 126, 20, 0.28);
 }
 
-.progress-bar.basic-bar {
-  background: linear-gradient(90deg, #6c757d, #adb5bd);
+.skills
+  .skills-grid
+  .skill-card
+  .skill-item
+  .skill-bar
+  .progress-bar.basic-bar {
+  background: linear-gradient(90deg, #5c636a, #8c959e);
+  box-shadow: 0 2px 8px rgba(108, 117, 125, 0.24);
 }
 
 .progress-bar {
@@ -201,7 +223,7 @@ pre code.hljs {
   width: 100%;
   flex-shrink: 0;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 16px;
 }
 
 .event-gallery .event-card {
@@ -225,7 +247,7 @@ pre code.hljs {
   display: grid;
   grid-template-columns: 2fr 1fr;
   grid-template-rows: 1fr 1fr;
-  gap: 4px;
+  gap: 5px;
   height: 220px;
   background: #0b1a33;
 }
@@ -497,7 +519,6 @@ pre code.hljs {
   border-radius: 50%;
 }
 
-/* Fixed Top Header Navigation */
 body {
   padding-top: 50px;
 }
@@ -725,7 +746,7 @@ button.mobile-nav-toggle {
     color: var(--heading-color) !important;
     padding: 14px 16px !important;
     gap: 10px;
-    border-radius: 12px;
+    border-radius: 16px;
     border: 1px solid rgba(15, 23, 42, 0.08);
     background: #f8fafc;
     font-size: 16px;
@@ -757,7 +778,7 @@ button.mobile-nav-toggle {
       transparent 88%
     ) !important;
     border: 1px solid color-mix(in srgb, var(--accent-color), transparent 65%) !important;
-    border-radius: 12px;
+    border-radius: 16px;
     box-shadow: none;
     font-weight: 700;
   }
@@ -799,11 +820,10 @@ button.mobile-nav-toggle {
   white-space: nowrap;
 }
 
-/* Courses grid layout (equal-height cards, aligned tags, clean hierarchy) */
 .features-2 .courses-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 10px;
   margin-bottom: 30px;
 }
 
@@ -861,13 +881,11 @@ button.mobile-nav-toggle {
   }
 }
 
-/* Footer: social icons first with spacing before copyright */
 .footer .social-links {
   margin-top: 0;
   margin-bottom: 20px;
 }
 
-/* Direct contact dropdown (click + hover) */
 #about.section {
   overflow: visible;
   position: relative;
@@ -883,13 +901,13 @@ button.mobile-nav-toggle {
 .direct-contact-dropdown .dropdown-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
 .direct-contact-dropdown .dropdown-menu {
   min-width: 190px;
   padding: 6px;
-  border-radius: 12px;
+  border-radius: 16px;
   border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
   background-color: var(--surface-color, #ffffff);
@@ -915,7 +933,9 @@ button.mobile-nav-toggle {
   font-size: 14px;
   font-weight: 500;
   color: var(--default-color);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 .direct-contact-dropdown .dropdown-item:hover,
@@ -925,35 +945,34 @@ button.mobile-nav-toggle {
 }
 
 .direct-contact-dropdown .dropdown-item .bi-whatsapp {
-  color: #25D366;
-  font-size: 17px;
+  color: #25d366;
+  font-size: 16px;
 }
 
 .direct-contact-dropdown .dropdown-item .bi-telegram {
-  color: #229ED9;
-  font-size: 17px;
+  color: #229ed9;
+  font-size: 16px;
 }
 
-/* Two-Row Partners & Teaching Logos Slider */
 .partners-section {
   overflow: hidden;
-  padding: 60px 0;
+  padding: 50px 0;
 }
 
 .partners-section .section-title {
-  margin-bottom: 32px;
+  margin-bottom: 10px;
 }
 
 .partners-section .section-title p {
-  color: color-mix(in srgb, var(--default-color), transparent 22%);
-  font-size: 15px;
-  margin-top: 8px;
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  font-size: 16px;
+  margin-top: 10px;
 }
 
 .partners-marquee {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 20px;
   direction: ltr;
   overflow: hidden;
   -webkit-mask-image: linear-gradient(
@@ -976,7 +995,8 @@ button.mobile-nav-toggle {
   display: flex;
   width: max-content;
   will-change: transform;
-  animation: partners-scroll-forward 55s linear infinite;
+  margin-top: 10px;
+  animation: partners-scroll-forward 60s linear infinite;
 }
 
 .partners-marquee-row[data-direction="reverse"] {
@@ -992,18 +1012,18 @@ button.mobile-nav-toggle {
 .partners-marquee-group {
   display: flex;
   align-items: stretch;
-  gap: 16px;
-  padding-right: 16px;
+  gap: 10px;
+  padding-right: 10px;
 }
 
 .partner-card {
   direction: rtl;
-  flex: 0 0 210px;
-  width: 210px;
+  flex: 0 0 250px;
+  width: 250px;
   background: var(--surface-color);
   border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 16px;
-  padding: 14px 14px 16px;
+  padding: 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1024,26 +1044,24 @@ button.mobile-nav-toggle {
 
 .partner-logo-box {
   width: 100%;
-  height: 84px;
-  border-radius: 12px;
+  height: 150px;
+  border-radius: 16px;
   background: #f8fafc;
   border: 1px solid rgba(15, 23, 42, 0.05);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 16px;
+  padding: 10px;
   overflow: hidden;
 }
 
 .partner-logo-box img {
-  max-width: 100%;
-  max-height: 100%;
   width: auto;
   height: auto;
+  max-width: 80%;
   object-fit: contain;
   display: block;
-  filter: grayscale(100%) contrast(1.06);
-  opacity: 0.84;
+  filter: grayscale(100%) contrast(1);
   transition:
     filter 0.25s ease,
     opacity 0.25s ease,
@@ -1053,7 +1071,7 @@ button.mobile-nav-toggle {
 .partner-card:hover .partner-logo-box img {
   filter: grayscale(0%) contrast(1);
   opacity: 1;
-  transform: scale(1.04);
+  transform: scale(1);
 }
 
 .partner-logo-placeholder {
@@ -1061,9 +1079,9 @@ button.mobile-nav-toggle {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 5px;
   color: #94a3b8;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -1074,11 +1092,11 @@ button.mobile-nav-toggle {
 
 .partner-name {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
-  line-height: 1.55;
+  line-height: 2;
   color: var(--heading-color);
-  min-height: 41px;
+  min-height: 50px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -1089,11 +1107,10 @@ button.mobile-nav-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 3px 10px;
+  padding: 5px 15px;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  margin-top: auto;
 }
 
 .partner-type-badge.is-work {
@@ -1128,24 +1145,24 @@ button.mobile-nav-toggle {
 
 @media (max-width: 768px) {
   .partners-section {
-    padding: 44px 0;
+    padding: 50px 0;
   }
 
   .partner-card {
-    flex: 0 0 172px;
-    width: 172px;
-    padding: 12px;
-    border-radius: 14px;
+    flex: 0 0 200px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 16px;
   }
 
   .partner-logo-box {
-    height: 72px;
-    padding: 10px 12px;
+    height: 120px;
+    padding: 10px;
   }
 
   .partner-name {
     font-size: 12px;
-    min-height: 38px;
+    min-height: 50px;
   }
 }
 
@@ -1158,5 +1175,70 @@ button.mobile-nav-toggle {
 
   .partners-marquee-row {
     animation: none;
+  }
+}
+
+.skills .portfolio-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 30px;
+  list-style: none;
+}
+
+.skills .portfolio-filters li {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 10px;
+  cursor: pointer;
+  background: var(--surface-color);
+  color: var(--default-color);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.skills .portfolio-filters li:hover {
+  color: var(--accent-color);
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+
+.skills .portfolio-filters li.filter-active {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.skills-grid [data-skill-category].is-hidden {
+  display: none !important;
+}
+
+.skills-grid [data-skill-category].skill-card-entering {
+  animation: skillCardFadeIn 0.28s ease both;
+}
+
+@keyframes skillCardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .skills .portfolio-filters {
+    gap: 10px;
+  }
+
+  .skills .portfolio-filters li {
+    padding: 8px 20px;
+    font-size: 14px;
   }
 }
