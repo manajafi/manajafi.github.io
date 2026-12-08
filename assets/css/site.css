@@ -1,4 +1,4 @@
-﻿@font-face {
+@font-face {
   font-family: "IRANSansX";
   src: url("../font/IRANSansXFaNum-Regular.woff") format("woff");
   font-weight: 500;
@@ -1188,29 +1188,48 @@ button.mobile-nav-toggle {
   list-style: none;
 }
 
-.skills .portfolio-filters li {
+.portfolio .portfolio-filters li,
+.features-2 .portfolio-filters li,
+.skills .portfolio-filters li,
+.portfolio-filters li {
   font-size: 16px;
   font-weight: 500;
-  padding: 8px 10px;
+  padding: 8px 16px;
   cursor: pointer;
   background: var(--surface-color);
   color: var(--default-color);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 72%);
   border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
   display: flex;
   align-items: center;
   gap: 10px;
   transition: all 0.3s ease;
 }
 
-.skills .portfolio-filters li:hover {
+.portfolio .portfolio-filters li:hover,
+.features-2 .portfolio-filters li:hover,
+.skills .portfolio-filters li:hover,
+.portfolio-filters li:hover {
   color: var(--accent-color);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 35%);
   transform: translateY(-2px);
-  background: color-mix(in srgb, var(--accent-color), transparent 80%);
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-color), transparent 85%);
 }
 
-.skills .portfolio-filters li.filter-active {
+.portfolio .portfolio-filters li.filter-active,
+.portfolio .portfolio-filters li.filter-active:hover,
+.features-2 .portfolio-filters li.filter-active,
+.features-2 .portfolio-filters li.filter-active:hover,
+.skills .portfolio-filters li.filter-active,
+.skills .portfolio-filters li.filter-active:hover,
+.portfolio-filters li.filter-active,
+.portfolio-filters li.filter-active:hover {
   background: var(--accent-color);
   color: var(--contrast-color);
+  border-color: var(--accent-color);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-color), transparent 72%);
 }
 
 .skills-grid [data-skill-category].is-hidden {
@@ -1237,8 +1256,11 @@ button.mobile-nav-toggle {
     gap: 10px;
   }
 
-  .skills .portfolio-filters li {
-    padding: 8px 20px;
+  .portfolio .portfolio-filters li,
+  .features-2 .portfolio-filters li,
+  .skills .portfolio-filters li,
+  .portfolio-filters li {
+    padding: 8px 16px;
     font-size: 14px;
   }
 }
